@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "label": "D4DJ 11.0.1 ARM64 / MuMu Houdini 7",
+  "label": "D4DJ 11.1.0 ARM64 / MuMu Houdini 7",
   "pointerSize": 8,
   "buildGuard": {
-    "rva": 56280172,
+    "rva": 56317004,
     "guard": "fe0f1ef8f44f01a9"
   },
   "nativeBridge": {
@@ -20,67 +20,67 @@
   },
   "api": {
     "il2cpp_gchandle_new": {
-      "rva": 54286312,
+      "rva": 54262420,
       "guard": "71e8ff17ff0301d1"
     },
     "il2cpp_object_get_class": {
-      "rva": 54286656,
+      "rva": 54262764,
       "guard": "cfcb0014dccc0014"
     },
     "il2cpp_thread_attach": {
-      "rva": 54286796,
+      "rva": 54262904,
       "guard": "80200114a7200114"
     },
     "il2cpp_class_from_name": {
-      "rva": 54284460,
+      "rva": 54260568,
       "guard": "ef6b011413630114"
     },
     "il2cpp_runtime_invoke": {
-      "rva": 54286740,
+      "rva": 54262848,
       "guard": "0859011417520114"
     },
     "il2cpp_domain_get_assemblies": {
-      "rva": 54285692,
+      "rva": 54261800,
       "guard": "fe4fbfa9f30301aa"
     },
     "il2cpp_domain_get": {
-      "rva": 54285680,
+      "rva": 54261788,
       "guard": "e9120114e00301aa"
     },
     "il2cpp_thread_detach": {
-      "rva": 54286800,
+      "rva": 54262908,
       "guard": "a7200114da230114"
     },
     "il2cpp_string_new": {
-      "rva": 54286768,
+      "rva": 54262876,
       "guard": "efc30014eec30014"
     },
     "il2cpp_array_new": {
-      "rva": 54284384,
+      "rva": 54260492,
       "guard": "79cd00147fcd0014"
     },
     "il2cpp_assembly_get_image": {
-      "rva": 54284404,
+      "rva": 54260512,
       "guard": "02ce001423630114"
     },
     "il2cpp_class_get_method_from_name": {
-      "rva": 54284500,
+      "rva": 54260608,
       "guard": "15640114ead50014"
     },
     "il2cpp_object_new": {
-      "rva": 54286668,
+      "rva": 54262776,
       "guard": "fe0f1ff8a7cc0094"
     },
     "il2cpp_class_get_type": {
-      "rva": 54284628,
+      "rva": 54260736,
       "guard": "00800091c0035fd6"
     },
     "il2cpp_gchandle_free": {
-      "rva": 54286440,
+      "rva": 54262548,
       "guard": "a7e9ff1700028052"
     },
     "il2cpp_type_get_object": {
-      "rva": 54286880,
+      "rva": 54262988,
       "guard": "0ed3001400430114"
     }
   },
